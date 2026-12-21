@@ -77,7 +77,9 @@ class AppTheme {
                 const TextStyle(fontSize: 14, fontWeight: FontWeight.w600),
           )
           .apply(
-              bodyColor: AppColors.textDark, displayColor: AppColors.textDark),
+              fontFamily: 'Roboto',
+              bodyColor: AppColors.textDark,
+              displayColor: AppColors.textDark),
       appBarTheme: const AppBarTheme(
         backgroundColor: AppColors.cream,
         foregroundColor: AppColors.textDark,
@@ -85,6 +87,7 @@ class AppTheme {
         scrolledUnderElevation: 0,
         centerTitle: false,
         titleTextStyle: TextStyle(
+          fontFamily: 'Roboto',
           color: AppColors.textDark,
           fontSize: 20,
           fontWeight: FontWeight.w800,
@@ -132,7 +135,7 @@ class AppTheme {
           shape: RoundedRectangleBorder(
               borderRadius: BorderRadius.circular(16)),
           textStyle:
-              const TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+              const TextStyle(fontFamily: 'Roboto', fontSize: 16, fontWeight: FontWeight.w700),
         ),
       ),
       filledButtonTheme: FilledButtonThemeData(
@@ -143,7 +146,7 @@ class AppTheme {
           shape: RoundedRectangleBorder(
               borderRadius: BorderRadius.circular(14)),
           textStyle:
-              const TextStyle(fontSize: 15, fontWeight: FontWeight.w700),
+              const TextStyle(fontFamily: 'Roboto', fontSize: 15, fontWeight: FontWeight.w700),
         ),
       ),
       outlinedButtonTheme: OutlinedButtonThemeData(
@@ -154,7 +157,7 @@ class AppTheme {
           shape: RoundedRectangleBorder(
               borderRadius: BorderRadius.circular(14)),
           textStyle:
-              const TextStyle(fontSize: 15, fontWeight: FontWeight.w700),
+              const TextStyle(fontFamily: 'Roboto', fontSize: 15, fontWeight: FontWeight.w700),
         ),
       ),
       chipTheme: ChipThemeData(
@@ -162,8 +165,9 @@ class AppTheme {
         selectedColor: AppColors.coffee,
         secondarySelectedColor: AppColors.coffee,
         labelStyle: const TextStyle(
+            fontFamily: 'Roboto',
             color: AppColors.textDark, fontWeight: FontWeight.w600),
-        secondaryLabelStyle: const TextStyle(color: Colors.white),
+        secondaryLabelStyle: const TextStyle(fontFamily: 'Roboto', color: Colors.white),
         side: const BorderSide(color: AppColors.divider),
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(30)),
         padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
@@ -191,7 +195,7 @@ class AppTheme {
       snackBarTheme: SnackBarThemeData(
         behavior: SnackBarBehavior.floating,
         backgroundColor: AppColors.espresso,
-        contentTextStyle: const TextStyle(color: Colors.white),
+        contentTextStyle: const TextStyle(fontFamily: 'Roboto', color: Colors.white),
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
       ),
       dividerTheme: const DividerThemeData(color: AppColors.divider, space: 1),

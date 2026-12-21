@@ -89,6 +89,7 @@ class _SignupScreenState extends State<SignupScreen> {
                 padding: const EdgeInsets.fromLTRB(24, 0, 24, 32),
                 child: Form(
                   key: _formKey,
+                  autovalidateMode: AutovalidateMode.onUserInteraction,
                   child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
                     const Text('I am a…', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16)),
                     const SizedBox(height: 10),

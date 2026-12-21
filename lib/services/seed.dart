@@ -330,7 +330,11 @@ class Seed {
         final growth = 1 + (5 - m) * 0.06;
         void add(bool income, String cat, String title, double amount, int day,
             {String status = TxnStatus.paid, int? dueIn}) {
-          final date = DateTime(monthStart.year, monthStart.month, day.clamp(1, 28));
+          // The current month is spread over the days that have passed, so the
+          // demo shows a full month's activity on any day of the month.
+          var d = day.clamp(1, 28);
+          if (m == 0) d = 1 + ((d - 1) * (now.day - 1) / 27).round();
+          final date = DateTime(monthStart.year, monthStart.month, d);
           if (date.isAfter(now)) return;
           txns.add(CafeTransaction(
             id: 'tx_${tId++}', cafeId: c.id, isIncome: income, category: cat,

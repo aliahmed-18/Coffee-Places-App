@@ -135,6 +135,7 @@ class _EditBranchScreenState extends State<EditBranchScreen> {
       ),
       body: Form(
         key: _formKey,
+        autovalidateMode: AutovalidateMode.onUserInteraction,
         child: ListView(padding: const EdgeInsets.fromLTRB(20, 4, 20, 40), children: [
           // ------------------------------------------------ photos
           _title('Interior & menu photos'),
@@ -228,7 +229,7 @@ class _EditBranchScreenState extends State<EditBranchScreen> {
           ]),
           const Padding(
             padding: EdgeInsets.only(top: 6),
-            child: Text('Applies to every day. Set per-day hours in Bookings → Availability.',
+            child: Text('Applies to every day. Set per-day hours in Bookings > Availability.',
                 style: TextStyle(color: AppColors.textMuted, fontSize: 12)),
           ),
           // ------------------------------------------------ prices

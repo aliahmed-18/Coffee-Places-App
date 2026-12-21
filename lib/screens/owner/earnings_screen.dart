@@ -266,7 +266,10 @@ class _TxnTile extends StatelessWidget {
           ),
           title: Text(t.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700)),
           subtitle: Row(children: [
-            Text('${t.category} · ${Fmt.dayMonth(t.date)}', style: const TextStyle(fontSize: 12)),
+            Flexible(
+              child: Text('${t.category} · ${Fmt.dayMonth(t.date)}',
+                  maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 12)),
+            ),
             if (!t.isIncome) ...[
               const SizedBox(width: 6),
               Pill(status, color: TxnStatus.color(status)),
